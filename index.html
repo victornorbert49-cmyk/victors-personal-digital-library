@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="sw">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123d7a">
+<title>Victor's Personal Digital Library</title>
+<style>
+:root{--blue:#174a91;--deep:#10356b;--pale:#edf4ff;--ink:#17243a;--muted:#66758b;--line:#e2e9f2}
+*{box-sizing:border-box}body{margin:0;background:#f5f8fc;color:var(--ink);font:15px/1.5 system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif}
+header{background:linear-gradient(120deg,var(--deep),#2464b6);color:#fff;padding:24px 18px 28px}
+.wrap{max-width:1050px;margin:auto} .top{display:flex;align-items:center;gap:12px}.logo{width:44px;height:44px;border-radius:14px;background:#fff;color:var(--blue);display:grid;place-items:center;font-size:24px;font-weight:800}
+h1{font-size:21px;line-height:1.2;margin:0}header p{margin:12px 0 0;color:#dce9ff}
+main{max-width:1050px;margin:22px auto;padding:0 16px}.notice{background:#fff8e8;border:1px solid #f2dfad;border-radius:12px;padding:12px 14px;color:#76551b;font-size:13px;margin-bottom:18px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:18px}.stat,.panel,.tile{background:white;border:1px solid var(--line);border-radius:15px;padding:15px}.stat strong{display:block;font-size:20px;color:var(--blue)}.stat span{font-size:12px;color:var(--muted)}
+h2{font-size:17px;margin:0 0 12px}.section{margin:18px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(145px,1fr));gap:12px}.tile{display:flex;align-items:center;gap:11px;text-align:left;color:var(--ink);cursor:pointer}.tile:hover{border-color:#9bb9e8;background:#fbfdff}.emoji{font-size:25px}.tile b{display:block;font-size:14px}.tile small{color:var(--muted)}
+.toolbar{display:flex;gap:10px;flex-wrap:wrap;margin:14px 0}.btn{border:0;border-radius:10px;background:var(--blue);color:white;padding:11px 15px;font-weight:650;cursor:pointer}.btn.secondary{background:var(--pale);color:var(--blue)}input[type=search]{flex:1;min-width:180px;border:1px solid var(--line);border-radius:10px;padding:11px 13px;font:inherit;background:white}
+.empty{text-align:center;padding:28px 12px;color:var(--muted)}.empty .big{font-size:34px}
+footer{text-align:center;color:var(--muted);font-size:12px;padding:24px}
+@media(max-width:520px){.stats{grid-template-columns:1fr 1fr}.stats .stat:last-child{grid-column:span 2}h1{font-size:18px}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+  <div class="top"><div class="logo">V</div><div><h1>Victor's Personal Digital Library</h1><div style="font-size:12px;color:#dce9ff">Your personal space for learning and files</div></div></div>
+  <p>Karibu kwenye maktaba yako ya kidijitali. Panga vifaa vya masomo na nyaraka zako sehemu moja.</p>
+</div></header>
+<main>
+  <div class="notice"><b>Toleo la mwanzo:</b> Huu ni muonekano wa website tu. Upload, akaunti za wageni, preview salama na hifadhi ya mafaili bado vitaunganishwa kabla ya matumizi halisi.</div>
+  <div class="stats">
+    <div class="stat"><strong>0</strong><span>Mafaili yaliyohifadhiwa</span></div>
+    <div class="stat"><strong>0</strong><span>Folda</span></div>
+    <div class="stat"><strong>1 GB</strong><span>Lengo la ukubwa wa faili</span></div>
+  </div>
+  <section class="section"><h2>Makundi ya mafaili</h2>
+    <div class="grid">
+      <button class="tile"><span class="emoji">📚</span><span><b>College Materials</b><small>Notes, assignments, tests</small></span></button>
+      <button class="tile"><span class="emoji">🖼️</span><span><b>My Photos</b><small>Picha binafsi</small></span></button>
+      <button class="tile"><span class="emoji">🎬</span><span><b>Videos</b><small>Video na recordings</small></span></button>
+      <button class="tile"><span class="emoji">📄</span><span><b>Documents</b><small>PDF, Word, Excel</small></span></button>
+      <button class="tile"><span class="emoji">🎵</span><span><b>Audio</b><small>Audio files</small></span></button>
+      <button class="tile"><span class="emoji">🗂️</span><span><b>Other Files</b><small>ZIP na mafaili mengine</small></span></button>
+    </div>
+  </section>
+  <section class="panel section">
+    <h2>Maktaba yangu</h2>
+    <div class="toolbar">
+      <input type="search" placeholder="Tafuta mafaili... (itawezeshwa baadaye)" disabled>
+      <button class="btn" disabled title="Itapatikana baada ya kuunganisha hifadhi">＋ Upload file</button>
+      <button class="btn secondary" disabled title="Itapatikana baadaye">＋ New folder</button>
+    </div>
+    <div class="empty"><div class="big">📂</div><b>Bado hakuna mafaili</b><div>Sehemu ya kuhifadhi na kuangalia mafaili itaunganishwa katika hatua zinazofuata.</div></div>
+  </section>
+</main>
+<footer>Victor's Personal Digital Library · Initial website preview</footer>
+</body>
+</html>
