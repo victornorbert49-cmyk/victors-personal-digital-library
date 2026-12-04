@@ -53,5 +53,18 @@ footer{text-align:center;color:var(--muted);font-size:12px;padding:24px}
   </section>
 </main>
 <footer>Victor's Personal Digital Library · Initial website preview</footer>
+  <!-- Supabase connection -->
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
+<script>
+  const SUPABASE_URL = 'https://xrbhkdurocfbpryrsmqu.supabase.co';
+
+  const SUPABASE_PUBLISHABLE_KEY = 'sb_publishable_NEqrk4fAGGUrX9dyvaYsGg_DqfmCJ9Z';
+
+  const supabaseClient = window.supabase.createClient(
+    SUPABASE_URL,
+    SUPABASE_PUBLISHABLE_KEY
+  );
+</script>
 </body>
 </html>
